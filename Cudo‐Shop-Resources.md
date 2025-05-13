@@ -1,4 +1,4 @@
-# Welcome to the Cudo-Shop Wiki!
+# Cudo‐Shop Project Resources
 
 #### CUDO-SHOP Board [ Trello ]
 
