@@ -1,5 +1,3 @@
-# Cudo‐Shop Project Resources
-
 #### CUDO-SHOP Board [ Trello ]
 
 - [Agile Board access link](https://trello.com/invite/b/681e00fe2c88f48e6948eef6/ATTI25b33c2e11241082fcc84566a6c82ed4710A6EF4/agile-board-template-trello)
