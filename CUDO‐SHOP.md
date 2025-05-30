@@ -9,3 +9,4 @@
 #### Tools
 
 - [CommerceTools API](https://docs.commercetools.com/api)
+- [Commercetools Import API | Documentation](https://www.postman.com/lunar-module-cosmonaut-25573673/straw-hat-s/documentation/pkzm4e4/commercetools-import-api)
