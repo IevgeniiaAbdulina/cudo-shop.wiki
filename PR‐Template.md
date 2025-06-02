@@ -41,3 +41,35 @@ _Describe the big picture of your changes here_
 - [x] Database migration is added or not needed
 - [x] Documentation is updated/provided or not needed
 - [ ] Changes are tested locally
+
+---
+short version
+
+## Cudo-Shop
+
+### [Sprint 3 - Catalog Product, Detailed Product, and User Profile Pages Implementation](https://github.com/rolling-scopes-school/tasks/blob/master/tasks/eCommerce-Application/Sprints/Sprint%233.md) 📚🔍👥
+
+#### 🟢 Display User Profile Information (+20 / 30 points)
+
+1. Screenshot:
+<img width="600" alt="edit mode screenshot image" src="" />
+
+2. Done 02.06.2025 / deadline 09.06.2025
+
+---
+
+##### 📝 This is a ...
+
+- [x] New feature
+
+##### 🔗 Related issue link
+
+- [x] (+20 / 20 points) Provide a user-friendly interface for users to switch to an edit mode, where they can update their personal details, email, and addresses. [RSS-ECOMM-3_15](https://github.com/rolling-scopes-school/tasks/blob/master/tasks/eCommerce-Application/Sprints/Sprint3/RSS-ECOMM-3_15.md) ✏️
+
+##### ☑️ Self Check before Merge
+
+⚠️ _Please check all items below before review_ ⚠️
+
+- [x] Users can switch to an edit mode on the User Profile page, either through inline editing or a modal window.
+- [x] Changes made in the edit mode can be saved.
+- [x] User is informed of the success or failure of the update operation.
