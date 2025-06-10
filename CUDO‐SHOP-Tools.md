@@ -1,6 +1,6 @@
 #### CUDO-SHOP Project 
 
-- [Task Management System] (https://github.com/IevgeniiaAbdulina/cudo-shop/projects)
+- [Task Management System in GitHub](https://github.com/users/IevgeniiaAbdulina/projects/3)
 
 #### CUDO-SHOP App Structure Board [ drow.io ]
 
