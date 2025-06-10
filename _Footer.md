@@ -1,0 +1,1 @@
+_<a href="https://www.freepik.com/free-vector/ebooks-collection-library-archive-e-reading-literature-male-cartoon-character-loading-books-ereader-man-putting-novels-covers-bookshelf_12145570.htm#fromView=search&page=1&position=13&uuid=48db2837-9920-496c-bf04-b6e3c2ba8dfb&query=Ecommerce+books" style="color: gray">Image by vectorjuice on Freepik</a>_
