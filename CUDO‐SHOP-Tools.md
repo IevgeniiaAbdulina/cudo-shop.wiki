@@ -1,6 +1,6 @@
-#### CUDO-SHOP Board [ Trello ]
+#### CUDO-SHOP Project 
 
-- [Agile Board access link](https://trello.com/invite/b/681e00fe2c88f48e6948eef6/ATTI25b33c2e11241082fcc84566a6c82ed4710A6EF4/agile-board-template-trello)
+- [Task Management System] (https://github.com/IevgeniiaAbdulina/cudo-shop/projects)
 
 #### CUDO-SHOP App Structure Board [ drow.io ]
 
