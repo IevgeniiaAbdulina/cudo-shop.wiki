@@ -6,4 +6,4 @@
 - [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#volha-rekun)
 
 ### Webpage
-[Cudo-Shop page](https://ievgeniiaabdulina.github.io/cudo-shop/)
+[CUDO-SHOP page](https://ievgeniiaabdulina.github.io/cudo-shop/)
