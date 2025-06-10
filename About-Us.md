@@ -40,7 +40,7 @@ _Highlight my contributions to the project_
 
 ---
 
-## 🙋‍♀️ Volha Rekun
+## Volha Rekun
 
 #### 🎯 My role in a team: Developer
 
