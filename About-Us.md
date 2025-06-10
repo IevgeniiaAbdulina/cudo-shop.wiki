@@ -1,6 +1,8 @@
-# About our team
+# Team Members:
 
-## Alena Papruha
+## 🙋‍♀️ Alena Papruha
+
+#### 🎯 My role in a team: Developer
 
 #### 🌐 Contact information
 
@@ -13,35 +15,15 @@
 - Angular
 - TypeScript
 - SASS
-
-#### 🎯 My role in a team: Developer
 
 _Highlight my contributions to the project_
 
 ---
 
-## Ievgeniia Abdulina
-
-#### 🌐 Contact information
-
-- [Email]()
-- [LinkedIn]()
-- [GitGub]()
-
-#### 💻 Technical skills
-
-- Angular
-- TypeScript
-- SASS
+## 🙋‍♀️ Ievgeniia Abdulina
 
 #### 🎯 My role in a team: Developer [Team Leader]
 
-_Highlight my contributions to the project_
-
----
-
-## Volha Rekun
-
 #### 🌐 Contact information
 
 - [Email]()
@@ -54,6 +36,24 @@ _Highlight my contributions to the project_
 - TypeScript
 - SASS
 
+_Highlight my contributions to the project_
+
+---
+
+## 🙋‍♀️ Volha Rekun
+
 #### 🎯 My role in a team: Developer
+
+#### 🌐 Contact information
+
+- [Email]()
+- [LinkedIn]()
+- [GitGub]()
+
+#### 💻 Technical skills
+
+- Angular
+- TypeScript
+- SASS
 
 _Highlight my contributions to the project_
