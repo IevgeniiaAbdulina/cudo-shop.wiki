@@ -20,7 +20,7 @@ _Highlight my contributions to the project_
 
 ---
 
-### [Ievgeniia Abdulina](#student-2)
+## [Ievgeniia Abdulina](#student-2)
 
 #### 🌐 Contact information
 
@@ -40,7 +40,7 @@ _Highlight my contributions to the project_
 
 ---
 
-### [Volha Rekun](#student-3)
+## [Volha Rekun](#student-3)
 
 #### 🌐 Contact information
 
