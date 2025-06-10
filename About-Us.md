@@ -5,6 +5,10 @@
 
 #### 🎯 My role in a team: Developer
 
+#### 📄 Short bio
+
+ - Add short information about yourself.
+
 #### 🌐 Contact information
 
 - [Email]()
@@ -17,7 +21,14 @@
 - TypeScript
 - SASS
 
-_Highlight my contributions to the project_
+#### The effective collaboration methods that led to creating the successful product.
+
+ - _Add your thoughts about collaboration methods leading to a successful product._
+
+
+#### Highlight my contributions to the project.
+
+ - _Highlight my contributions to the project_
 
 ---
 <br><br>
@@ -26,6 +37,11 @@ _Highlight my contributions to the project_
 
 #### 🎯 My role in a team: Developer [Team Leader]
 
+
+#### 📄 Short bio
+
+ - Add short information about yourself.
+
 #### 🌐 Contact information
 
 - [Email]()
@@ -38,7 +54,14 @@ _Highlight my contributions to the project_
 - TypeScript
 - SASS
 
-_Highlight my contributions to the project_
+#### The effective collaboration methods that led to creating the successful product.
+
+ - _Add your thoughts about collaboration methods leading to a successful product._
+
+
+#### Highlight my contributions to the project.
+
+ - _Highlight my contributions to the project_
 
 ---
 <br><br>
@@ -47,6 +70,14 @@ _Highlight my contributions to the project_
 
 #### 🎯 My role in a team: Developer
 
+🖼️ _Add a clear and relevant photo_
+
+<img width="150" alt="photo" src="" />
+
+#### 📄 Short bio
+
+ - Add short information about yourself.
+
 #### 🌐 Contact information
 
 - [Email]()
@@ -59,4 +90,11 @@ _Highlight my contributions to the project_
 - TypeScript
 - SASS
 
-_Highlight my contributions to the project_
+#### The effective collaboration methods that led to creating the successful product.
+
+ - _Add your thoughts about collaboration methods leading to a successful product._
+
+
+#### Highlight my contributions to the project.
+
+ - _Highlight my contributions to the project_
