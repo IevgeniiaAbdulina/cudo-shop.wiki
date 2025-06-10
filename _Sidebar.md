@@ -1,8 +1,8 @@
 ### About Us
-- [student](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-1)
-- [student](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-2)
-- [student](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-3)
+- [Alena Papruha](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-1)
+- [Ievgeniia Abdulina](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-2)
+- [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-3)
 
-### Demo
+### Webpage
 [Cudo-Shop page](https://ievgeniiaabdulina.github.io/cudo-shop/)
 
