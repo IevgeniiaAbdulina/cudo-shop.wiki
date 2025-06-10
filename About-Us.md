@@ -1,6 +1,6 @@
 # About our team
 
-## [Alena Papruha]
+## Alena Papruha
 
 #### 🌐 Contact information
 
@@ -20,7 +20,7 @@ _Highlight my contributions to the project_
 
 ---
 
-## [Ievgeniia Abdulina](#student-2)
+## Ievgeniia Abdulina
 
 #### 🌐 Contact information
 
