@@ -1,6 +1,6 @@
 # About our team
 
-## [Alena Papruha](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-1)
+## [Alena Papruha](#student-1)
 
 #### 🌐 Contact information
 
@@ -20,7 +20,7 @@ _Highlight my contributions to the project_
 
 ---
 
-### [Ievgeniia Abdulina](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-2)
+### [Ievgeniia Abdulina](#student-2)
 
 #### 🌐 Contact information
 
@@ -40,7 +40,7 @@ _Highlight my contributions to the project_
 
 ---
 
-### [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-3)
+### [Volha Rekun](#student-3)
 
 #### 🌐 Contact information
 
