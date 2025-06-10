@@ -1,6 +1,6 @@
 # About our team
 
-## [Alena Papruha](#student-1)
+## [Alena Papruha]
 
 #### 🌐 Contact information
 
@@ -40,7 +40,7 @@ _Highlight my contributions to the project_
 
 ---
 
-## [Volha Rekun](#student-3)
+## Volha Rekun
 
 #### 🌐 Contact information
 
