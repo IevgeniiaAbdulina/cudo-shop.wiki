@@ -1,7 +1,7 @@
 ### About Us
 - [Alena Papruha](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#Alena-Papruha)
-- [Ievgeniia Abdulina](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#ievgeniia-abdulina)
-- [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#volha-rekun)
+- [Ievgeniia Abdulina](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#Ievgeniia-Abdulina)
+- [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#Volha-Rekun)
 
 ### Webpage
 [Cudo-Shop page](https://ievgeniiaabdulina.github.io/cudo-shop/)
