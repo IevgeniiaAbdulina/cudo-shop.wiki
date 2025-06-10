@@ -47,14 +47,14 @@ short version
 
 ## Cudo-Shop
 
-### [Sprint 3 - Catalog Product, Detailed Product, and User Profile Pages Implementation](https://github.com/rolling-scopes-school/tasks/blob/master/tasks/eCommerce-Application/Sprints/Sprint%233.md) 📚🔍👥
+### [Sprint 4 - Detailed Product Page Enhancement, Basket Page, Catalog Page Enhancement, and About Us Page Implementation](https://github.com/rolling-scopes-school/tasks/blob/master/tasks/eCommerce-Application/Sprints/Sprint%234.md) 🛍️📊🙋‍♂️🙋‍♀️
 
 #### 🟢 Display User Profile Information (+20 / 30 points)
 
 1. Screenshot:
-<img width="600" alt="edit mode screenshot image" src="" />
+<img width="600" alt="screenshot image" src="" />
 
-2. Done 02.06.2025 / deadline 09.06.2025
+2. Done 12.06.2025 / deadline 23.06.2025
 
 ---
 
