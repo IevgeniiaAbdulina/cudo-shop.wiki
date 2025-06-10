@@ -1,6 +1,7 @@
 # Team Members:
+<br><br>
 
-## 🙋‍♀️ Alena Papruha
+## Alena Papruha
 
 #### 🎯 My role in a team: Developer
 
@@ -19,8 +20,9 @@
 _Highlight my contributions to the project_
 
 ---
+<br><br>
 
-## 🙋‍♀️ Ievgeniia Abdulina
+## Ievgeniia Abdulina
 
 #### 🎯 My role in a team: Developer [Team Leader]
 
@@ -39,8 +41,9 @@ _Highlight my contributions to the project_
 _Highlight my contributions to the project_
 
 ---
+<br><br>
 
-## Volha Rekun
+## Volha Rekun 🙋‍♀️
 
 #### 🎯 My role in a team: Developer
 
