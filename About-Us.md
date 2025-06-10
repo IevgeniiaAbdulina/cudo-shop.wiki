@@ -5,6 +5,10 @@
 
 #### 🎯 My role in a team: Developer
 
+🖼️ _Add a clear and relevant photo_
+
+<img width="150" alt="photo" src="" />
+
 #### 📄 Short bio
 
  - Add short information about yourself.
@@ -37,6 +41,9 @@
 
 #### 🎯 My role in a team: Developer [Team Leader]
 
+🖼️ _Add a clear and relevant photo_
+
+<img width="150" alt="photo" src="" />
 
 #### 📄 Short bio
 
