@@ -1,22 +1,59 @@
 # About our team
 
-## [Student name](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-1)
+## [Alena Papruha](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-1)
 
-### Contact information
+#### 🌐 Contact information
 
-- Email
-- LinkedIn
-- GitHub page
+- [Email]()
+- [LinkedIn]()
+- [GitGub]()
 
-### [Stident name](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-2)
+#### 💻 Technical skills
 
-- Email
-- LinkedIn
-- GitHub page
+- Angular
+- TypeScript
+- SASS
 
+#### 🎯 My role in a team: Developer
 
-### [Stident name](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-3)
+_Highlight my contributions to the project_
 
-- Email
-- LinkedIn
-- GitHub page
+---
+
+### [Ievgeniia Abdulina](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-2)
+
+#### 🌐 Contact information
+
+- [Email]()
+- [LinkedIn]()
+- [GitGub]()
+
+#### 💻 Technical skills
+
+- Angular
+- TypeScript
+- SASS
+
+#### 🎯 My role in a team: Developer [Team Leader]
+
+_Highlight my contributions to the project_
+
+---
+
+### [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#student-3)
+
+#### 🌐 Contact information
+
+- [Email]()
+- [LinkedIn]()
+- [GitGub]()
+
+#### 💻 Technical skills
+
+- Angular
+- TypeScript
+- SASS
+
+#### 🎯 My role in a team: Developer
+
+_Highlight my contributions to the project_
