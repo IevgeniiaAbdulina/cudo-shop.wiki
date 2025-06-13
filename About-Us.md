@@ -15,9 +15,9 @@
 
 #### 🌐 Contact information
 
-- [Email]()
-- [LinkedIn]()
-- [GitGub]()
+- E-mail: [link](link)
+- LinkedIn: [link](link)
+- GitHub: [link](link)
 
 #### 💻 Technical skills
 
@@ -43,21 +43,19 @@
 
 ## Ievgeniia Abdulina
 
-#### 🎯 My role in a team: Developer [Team Leader]
+#### 🎯 My role in a team: Developer, Team Leader
 
-🖼️ _Add a clear and relevant photo_
-
-<img width="150" alt="photo" src="" />
+<img width="150" alt="photo" src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2Fpersonal-photo.jpg?alt=media&token=48b20857-94c2-4fb3-940f-be41c7c00302" />
 
 #### 📄 Short bio
 
- - Add short information about yourself.
+_I am an inspired junior front-end developer excited to contribute my skills and enthusiasm to the dynamic team. Committed to staying current with the latest web development practices and offering responsive and engaging web solutions for diverse projects._
 
 #### 🌐 Contact information
 
-- [Email]()
-- [LinkedIn]()
-- [GitGub]()
+- E-mail: [ievgeniiaabdulina@gmail.com](ievgeniiaabdulina@gmail.com)
+- LinkedIn: [https://www.linkedin.com/in/ievgeniiaabdulina](https://www.linkedin.com/in/ievgeniiaabdulina)
+- GitHub: [https://github.com/ievgeniiaabdulina](https://github.com/ievgeniiaabdulina)
 
 #### 💻 Technical skills
 
@@ -95,9 +93,9 @@
 
 #### 🌐 Contact information
 
-- [Email]()
-- [LinkedIn]()
-- [GitGub]()
+- E-mail: [link](link)
+- LinkedIn: [link](link)
+- GitHub: [link](link)
 
 #### 💻 Technical skills
 
