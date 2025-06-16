@@ -5,36 +5,67 @@
 
 #### 🎯 My role in a team: Developer
 
-🖼️ _Add a clear and relevant photo_
-
-<img width="150" alt="photo" src="" />
+<img width="150" alt="photo" src="https://github.com/user-attachments/assets/a454eb76-9b59-4378-a33d-2c3df166f212" />
 
 #### 📄 Short bio
 
- - Add short information about yourself.
+I am a passionate and dedicated frontend developer with a focus on Angular and JavaScript technologies. Since 2023, I have been honing my skills in frontend development, and I recently completed the "JS/FE Course EN 2024Q4," earning a certificate for my achievements.
+
+Last year, I gained valuable experience during a 6-month internship as an Angular Developer, where I worked on a banking application project and improved my technical skills. I am currently seeking a junior frontend developer position to further develop my expertise and contribute to innovative projects.
 
 #### 🌐 Contact information
 
 - E-mail: [link](registrap93@gmail.com)
-- GitHub: [link](https://github.com/[AlenaVP](https://github.com/AlenaVP))
+- GitHub: [link](https://github.com/AlenaVP)
 
 #### 💻 Technical skills
 
-- Angular
-- TypeScript
-- SASS
+- **Frontend Development**: Angular, TypeScript, JavaScript, HTML5, CSS3, SASS, SCSS, Bootstrap, Angular Material
+- **Tools & Technologies**: Webpack, RxJS (basics), Karma, Jasmine, ESLint, Git, GitHub, GitLab, Microsoft Visual Studio Code, WebStorm
+- **Additional Knowledge** (basics): REST APIs, Node.js , WebSocket, Docker, Swagger, PostgreSQL, Leaflet, Figma, ServiceNow
+- **Programming Languages**: Java
+- **Concepts**: Object-Oriented Programming (OOP), Design Patterns
 
 #### 🏗️ Contributions
 
- - Highlight each team member's significant contributions to the project. 
- - These could include specific features implemented 💻, 
- - challenges overcome 🧗, or 
- - innovative ideas contributed 💡.
+During the development of our eCommerce application project, I actively contributed to various tasks across multiple sprints. My responsibilities included implementing key features, ensuring code quality, and collaborating with team members to achieve our project goals. Below are the specific tasks I completed:
+
+- Form templates for Login and Registration page
+- Implement client-side Form validation for Login and Registration pages
+- Add a button to navigate to the registration page
+- Create Customer (Registration page)
+- Add a button or link on the registration page that allows users to navigate to the login page
+- Default address during registration
+- Billing and Shipping addresses with commercetools API
+
+- Template for Display Product List
+- Fetch and Display Product List
+- Display Prices with and Without Discount for Discounted Products
+- Implement Robust Filtering Options for Product List Using commercetools API
+- Implement Search Functionality for Product List Using commercetools API
+
+- Add "Add to Cart" Button on Product Cards
+- Integrate Catalog Page with Commercetools API to get Cart or create one if it is not exist yet
+- Integrate Catalog Page with Commercetools API to Enable Adding Products to Cart
+- Add Product to Cart Functionality for Non-Duplicated Products
+- Remove Product from Cart Functionality
+
+Through these contributions, I demonstrated my ability to handle diverse tasks, collaborate effectively with my team, and deliver high-quality code. My work on this project has equipped me with practical experience and a solid foundation in frontend development, which I am eager to apply in a professional setting.
 
 #### 🤝 Collaboration
 
- - Describe how the team effectively collaborated to carry out the project 
- - and achieve a successful outcome 🎉.
+Our team's success in developing the eCommerce application was largely due to our effective collaboration and strong communication. We adopted Agile methodologies, which allowed us to work in sprints and continuously improve our processes and deliverables. Here are some key aspects of our collaboration:
+
+- **Regular Stand-Up Meetings**: We held daily stand-up meetings to discuss our progress, address any blockers, and align our efforts. This ensured that everyone was on the same page and could quickly resolve any issues that arose.
+- **Task Management**: We used task management tools GitHub Projects and Trello to organize our work, assign tasks, and track progress. This helped us stay organized and meet our deadlines efficiently.
+- **Code Reviews**: We conducted regular code reviews to maintain high code quality and share knowledge among team members. This practice not only improved our codebase but also fostered a culture of learning and continuous improvement.
+- **Communication Tools**: We utilized communication tools like Discord and Telegram to stay connected and facilitate real-time collaboration. These tools enabled us to quickly share updates, ask questions, and provide feedback.
+- **Knowledge Sharing**: We organized regular knowledge-sharing sessions where team members could present new technologies, best practices, or lessons learned from their tasks. This helped us stay updated with the latest trends and continuously improve our skills.
+- **Supportive Environment**: Our team fostered a supportive and inclusive environment where everyone felt comfortable sharing their ideas and asking for help. This positive atmosphere encouraged collaboration and innovation.
+<hr>
+By leveraging these collaborative practices, we were able to efficiently manage our tasks, overcome challenges, and deliver a high-quality eCommerce application. Our teamwork and dedication were key factors in achieving a successful outcome for the project.
+
+
 
 
 ---
