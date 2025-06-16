@@ -15,9 +15,8 @@
 
 #### 🌐 Contact information
 
-- E-mail: [link](link)
-- LinkedIn: [link](link)
-- GitHub: [link](link)
+- E-mail: [link](registrap93@gmail.com)
+- GitHub: [link](https://github.com/[AlenaVP](https://github.com/AlenaVP))
 
 #### 💻 Technical skills
 
