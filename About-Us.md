@@ -115,7 +115,7 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 
 🖼️ _Add a clear and relevant photo_
 
-<img width="150" alt="photo" src="" />
+<img width="150" alt="photo" src="https://drive.google.com/file/d/11hkL5hPbX1Jd0OhQmgg_HLT_YhQ_HNq4/view?usp=sharing" />
 
 #### 📄 Short bio
 
