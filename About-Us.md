@@ -135,12 +135,30 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 
 #### 🏗️ Contributions
 
+```
+[!!] Structure:
+      contributions: {
+        header: 'string',
+        body: 'string',
+        footer: 'string',
+      },
+```
  - Highlight each team member's significant contributions to the project. 
  - These could include specific features implemented 💻, 
  - challenges overcome 🧗, or 
  - innovative ideas contributed 💡.
 
-#### 🤝 Collaboration
 
+#### 🤝 Collaboration
+```
+[!!] Structure:
+      collaboration: {
+        header: 'string',
+        body: 'string',
+        footer: 'string',
+      },
+```
  - Describe how the team effectively collaborated to carry out the project 
  - and achieve a successful outcome 🎉.
+
+
