@@ -128,7 +128,10 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 - GitHub: [link](link)
 
 #### 💻 Technical skills
-
+```
+[!!] Structure:
+technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, JavaScript, HTML5, SASS, SCSS' }],
+```
 - Angular
 - TypeScript
 - SASS
