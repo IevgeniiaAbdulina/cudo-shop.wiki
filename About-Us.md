@@ -129,6 +129,7 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 
 #### 💻 Technical skills
 ```
+[ !!!!! ] But you don't have to ;) Feel free to write as you want.
 [!!] Structure:
 technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, JavaScript, HTML5, SASS, SCSS' }],
 ```
