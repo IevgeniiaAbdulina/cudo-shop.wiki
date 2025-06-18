@@ -128,12 +128,8 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 - GitHub: [https://github.com/rekunolya](https://github.com/rekunolya)
 
 #### 💻 Technical skills
-```
-[ !!!!! ] But you don't have to ;) Feel free to write as you want.
-[!!] Structure:
-technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, JavaScript, HTML5, SASS, SCSS' }],
-```
-- Frontend Development: Angular, TypeScript ...
+
+- Angular
 - TypeScript
 - SASS
 
@@ -155,19 +151,6 @@ During the development our team project, a had done:
 
 
 #### 🤝 Collaboration
-```
-[!!] Structure:
-      collaboration: {
-        header: 'string',
-        body: 'string',
-        footer: 'string',
-      },
-
-Start with some test. It will be header.
-- list of Collaboration
-- it will be body
-Finish with some text if you want. It will be footer.
-```
 
  - Describe how the team effectively collaborated to carry out the project 
  - and achieve a successful outcome 🎉.
