@@ -123,9 +123,9 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 
 #### 🌐 Contact information
 
-- E-mail: [link](link)
-- LinkedIn: [link](link)
-- GitHub: [link](link)
+- E-mail: [rekun.olya@gmail.com](rekun.olya@gmail.com)
+- LinkedIn: [https://www.linkedin.com/in/olga-rekun-981b95222/](https://www.linkedin.com/in/olga-rekun-981b95222/)
+- GitHub: [https://github.com/rekunolya](https://github.com/rekunolya)
 
 #### 💻 Technical skills
 ```
