@@ -132,7 +132,7 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 [!!] Structure:
 technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, JavaScript, HTML5, SASS, SCSS' }],
 ```
-- Angular
+- Frontend Development: Angular, TypeScript ...
 - TypeScript
 - SASS
 
@@ -151,6 +151,11 @@ technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, J
  - challenges overcome 🧗, or 
  - innovative ideas contributed 💡.
 
+Start with some test. It will be header.
+- list of contributions
+- it will be body
+Finish with some text if you want. It will be footer.
+
 
 #### 🤝 Collaboration
 ```
@@ -163,5 +168,10 @@ technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, J
 ```
  - Describe how the team effectively collaborated to carry out the project 
  - and achieve a successful outcome 🎉.
+
+Start with some test. It will be header.
+- list of Collaboration
+- it will be body
+Finish with some text if you want. It will be footer.
 
 
