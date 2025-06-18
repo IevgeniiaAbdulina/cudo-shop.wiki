@@ -145,16 +145,16 @@ technicalSkills: [{ tech: 'Frontend Development', stack: 'Angular, TypeScript, J
         body: 'string',
         footer: 'string',
       },
-```
- - Highlight each team member's significant contributions to the project. 
- - These could include specific features implemented 💻, 
- - challenges overcome 🧗, or 
- - innovative ideas contributed 💡.
 
 Start with some test. It will be header.
 - list of contributions
 - it will be body
 Finish with some text if you want. It will be footer.
+```
+ - Highlight each team member's significant contributions to the project. 
+ - These could include specific features implemented 💻, 
+ - challenges overcome 🧗, or 
+ - innovative ideas contributed 💡.
 
 
 #### 🤝 Collaboration
@@ -165,13 +165,11 @@ Finish with some text if you want. It will be footer.
         body: 'string',
         footer: 'string',
       },
-```
- - Describe how the team effectively collaborated to carry out the project 
- - and achieve a successful outcome 🎉.
 
 Start with some test. It will be header.
 - list of Collaboration
 - it will be body
 Finish with some text if you want. It will be footer.
-
-
+```
+ - Describe how the team effectively collaborated to carry out the project 
+ - and achieve a successful outcome 🎉.
