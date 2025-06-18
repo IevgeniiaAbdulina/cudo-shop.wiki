@@ -151,6 +151,7 @@ Start with some test. It will be header.
 - it will be body
 Finish with some text if you want. It will be footer.
 ```
+
  - Highlight each team member's significant contributions to the project. 
  - These could include specific features implemented 💻, 
  - challenges overcome 🧗, or 
@@ -171,5 +172,19 @@ Start with some test. It will be header.
 - it will be body
 Finish with some text if you want. It will be footer.
 ```
+During the development our team project, a had done:
+- header with logo, search and registration/login buttons;
+- designed registration and login pages;
+- designed main page and page not found;
+- implemented error handling on authorization;
+- developed template product detailed page with slider and modal with slider, fetch detailed information of a product from the commercetools API according to the requirements such as image(s), name, description, price, sales, currency;
+- added navigation buttons to catalog page on header;
+- designed empty cart and display friendly message for user with inviting to continue shopping, implemented button to catalog page;
+- implemented footer attribution info with links to developer`s GitHub, page "about us", link to project course and year of developing;
+- added RS School logo with link to RS School page;
+- implemented performance optimization with pagination, fetch products from the commerceTools API;
+- fetch products to main page;
+- and also searched and filled the commerceTools API with information about products, set tax category and discounts for selected categories; 
+
  - Describe how the team effectively collaborated to carry out the project 
  - and achieve a successful outcome 🎉.
