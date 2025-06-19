@@ -89,36 +89,28 @@ _Hello, nice to meet you! My name is Ievgeniia, I am an inspired junior front-en
 
 #### 💻 Technical skills
 
-*   Frontend Development: Angular & Redux, NgRx, TypeScript, React & Redux, JavaScript, RxJS, HTML5, CSS, SASS, SCSS, Bootstrap, Angular Material, npm, Webpack, Git, GitHub, MongoDB, VSCode, WebStorm
-    
+*   Frontend Development: Angular & Redux, NgRx, TypeScript, React & Redux, JavaScript, RxJS, HTML5, CSS, SASS, SCSS, Bootstrap, Angular Material, npm, Webpack, Git, GitHub, MongoDB, VSCode, WebStorm   
 *   Frontend Technologies: Design Patterns, Responsive Web Design, Object-Oriented Programming (OOP), Single Page Applications (SPAs), Web APIs, WebSocket
-    
-*   Prototyping Tools: Figma, Draw.io, Webflow, Adobe Illustrator, Adobe Photoshop
-    
+*   Prototyping Tools: Figma, Draw.io, Webflow, Adobe Illustrator, Adobe Photoshop   
 *   Testing and collaboration: GitHub Projects, Postman, Jest
 
 #### 🏗️ Contributions
 
 1.  Project management & Agile Coordination:
     
-    *   Spearheaded daily stand-ups and Agile (Scrum) processes, ensuring efficient collaboration, task prioritization, and sprint goal alignment.
-        
+    *   Spearheaded daily stand-ups and Agile (Scrum) processes, ensuring efficient collaboration, task prioritization, and sprint goal alignment.        
     *   Managed GitHub Projects to plan, track, and visualize work—organizing issues, pull requests for transparency and accountability.
-        
     *   Created UI mock-ups and prototypes, streamlining design discussions and accelerating frontend development.
         
 2.  Frontend Architecture & Setup:
     
     *   Initialized and structured the Angular project, establishing a scalable foundation.
-        
     *   Configured critical dev tools: ESLint, TSLint, Prettier, and Husky to enforce code quality, consistency, and pre-commit checks.
         
 3.  Authentication & State Management:
     
     *   Led user authentication via CommerceTools’ authorization service, ensuring secure access control.
-        
     *   Implemented Angular Auth Interceptors (for token handling) and Auth Guards (for role-based routing), enhancing security for authorized/unauthorized users.
-        
     *   Designed state management for seamless user sessions and data persistence.
         
 4.  E-Commerce Features & Commercetools Integration \[User Profile\]:
@@ -128,15 +120,12 @@ _Hello, nice to meet you! My name is Ievgeniia, I am an inspired junior front-en
 5.  E-Commerce Features & Commercetools Integration \[Catalog & Product Navigation\]:
     
     *   Built dynamic routing for Catalog and Product Detail pages.
-        
     *   Added sorting (price/name) and breadcrumb navigation for improved UX.
         
 6.  E-Commerce Features & Commercetools Integration \[Cart Page\]:
     
     *   Integrated CommerceTools API to display cart items (name, image, price) and calculate totals.
-        
     *   Enabled item quantity adjustments with real-time API sync and cost recalculation.
-        
     *   Implemented promo code functionality, applying discounts via API.
         
 7.  Commercetools Merchant Center:
@@ -146,15 +135,12 @@ _Hello, nice to meet you! My name is Ievgeniia, I am an inspired junior front-en
 8.  UX & Navigation:
     
     *   Developed About Us page, crafting content that highlighted: Development processes, Team collaboration workflows, and Individual team member contributions, recognizing each developer’s role and expertise.
-        
     *   Streamlined routing for About Us and Cart pages, ensuring intuitive navigation.
         
 9.  Impact & Innovation:
     
     *   Efficiency: Tools like Husky/Prettier reduced code review time by standardizing formatting, while GitHub Projects streamlined task tracking and team coordination.
-        
     *   User-Centric Design: Profile edit mode, cart features, and the About Us page enhanced transparency and customer engagement.
-        
     *   Technical Robustness: Auth Guards and Interceptors fortified security, while state management optimized performance.
 
 #### 🤝 Collaboration
@@ -164,7 +150,6 @@ Our team's success was driven by a structured yet adaptive system of collaborati
 1.  Daily Stand-up meetings:
     
     *   Synchronized priorities, surfaced blockers, and maintain momentum through concise progress sharing.
-        
     *   Proactive knowledge-sharing and cross-functional problem-solving.
         
 2.  Open Communication:
@@ -178,9 +163,7 @@ Our team's success was driven by a structured yet adaptive system of collaborati
 4.  Code Review:
     
     *   Enforced a "minimum one approval" policy for merges Pull Request.
-        
     *   Clean, maintainable code (validated via ESLint/Prettier).
-        
     *   Scalability considerations
         
 5.  Task Tracking:
