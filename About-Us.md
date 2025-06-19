@@ -187,7 +187,7 @@ This culture of transparency, accountability, and continuous improvement enabled
 
 🖼️ _Add a clear and relevant photo_
 
-<img width="150" alt="photo" src="https://drive.google.com/file/d/11hkL5hPbX1Jd0OhQmgg_HLT_YhQ_HNq4/view?usp=sharing" />
+<img width="150" alt="photo" src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2FFinal-task%2FVolha_Rekun.jpg?alt=media&token=d8dbd8d1-5d10-4c6c-b53a-1ae5cc2fe981" />
 
 #### 📄 Short bio
 
