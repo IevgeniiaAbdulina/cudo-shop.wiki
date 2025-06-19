@@ -79,7 +79,7 @@ By leveraging these collaborative practices, we were able to efficiently manage 
 
 #### 📄 Short bio
 
-_I am an inspired junior front-end developer excited to contribute my skills and enthusiasm to the dynamic team. Committed to staying current with the latest web development practices and offering responsive and engaging web solutions for diverse projects._
+_Hello, nice to meet you! My name is Ievgeniia, I am an inspired junior front-end developer excited to contribute my skills and enthusiasm to the dynamic team. Committed to staying current with the latest web development practices and offering responsive and engaging web solutions for diverse projects. Using my commercial experience in graphic design and UI Design, I want to develop a modern technical and interactive application and high-quality user experience. My hobby is reading fantasy books and playing video games. I am very interested in 3D modeling and 3D printing. I post photos and illustrations on Shutterstock and sell handmade polymer clay earrings. I love learning something new and opening new possibilities for the realization of my ideas._
 
 #### 🌐 Contact information
 
