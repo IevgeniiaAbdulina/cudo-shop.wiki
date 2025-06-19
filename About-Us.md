@@ -95,10 +95,63 @@ _I am an inspired junior front-end developer excited to contribute my skills and
 
 #### 🏗️ Contributions
 
- - Highlight each team member's significant contributions to the project. 
- - These could include specific features implemented 💻, 
- - challenges overcome 🧗, or 
- - innovative ideas contributed 💡.
+1.  Project management & Agile Coordination:
+    
+    *   Spearheaded daily stand-ups and Agile (Scrum) processes, ensuring efficient collaboration, task prioritization, and sprint goal alignment.
+        
+    *   Managed GitHub Projects to plan, track, and visualize work—organizing issues, pull requests for transparency and accountability.
+        
+    *   Created UI mock-ups and prototypes, streamlining design discussions and accelerating frontend development.
+        
+2.  Frontend Architecture & Setup:
+    
+    *   Initialized and structured the Angular project, establishing a scalable foundation.
+        
+    *   Configured critical dev tools: ESLint, TSLint, Prettier, and Husky to enforce code quality, consistency, and pre-commit checks.
+        
+3.  Authentication & State Management:
+    
+    *   Led user authentication via CommerceTools’ authorization service, ensuring secure access control.
+        
+    *   Implemented Angular Auth Interceptors (for token handling) and Auth Guards (for role-based routing), enhancing security for authorized/unauthorized users.
+        
+    *   Designed state management for seamless user sessions and data persistence.
+        
+4.  E-Commerce Features & Commercetools Integration \[User Profile\]:
+    
+    *   Developed the User Profile module, including editable fields and address management with real-time updates.
+        
+5.  E-Commerce Features & Commercetools Integration \[Catalog & Product Navigation\]:
+    
+    *   Built dynamic routing for Catalog and Product Detail pages.
+        
+    *   Added sorting (price/name) and breadcrumb navigation for improved UX.
+        
+6.  E-Commerce Features & Commercetools Integration \[Cart Page\]:
+    
+    *   Integrated CommerceTools API to display cart items (name, image, price) and calculate totals.
+        
+    *   Enabled item quantity adjustments with real-time API sync and cost recalculation.
+        
+    *   Implemented promo code functionality, applying discounts via API.
+        
+7.  Commercetools Merchant Center:
+    
+    *   Contributed to configuring CommerceTools in the Merchant Center panel for backend management.
+        
+8.  UX & Navigation:
+    
+    *   Developed About Us page, crafting content that highlighted: Development processes, Team collaboration workflows, and Individual team member contributions, recognizing each developer’s role and expertise.
+        
+    *   Streamlined routing for About Us and Cart pages, ensuring intuitive navigation.
+        
+9.  Impact & Innovation:
+    
+    *   Efficiency: Tools like Husky/Prettier reduced code review time by standardizing formatting, while GitHub Projects streamlined task tracking and team coordination.
+        
+    *   User-Centric Design: Profile edit mode, cart features, and the About Us page enhanced transparency and customer engagement.
+        
+    *   Technical Robustness: Auth Guards and Interceptors fortified security, while state management optimized performance.
 
 #### 🤝 Collaboration
 
