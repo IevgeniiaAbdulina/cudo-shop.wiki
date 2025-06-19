@@ -89,9 +89,13 @@ _Hello, nice to meet you! My name is Ievgeniia, I am an inspired junior front-en
 
 #### 💻 Technical skills
 
-- Angular
-- TypeScript
-- SASS
+*   Frontend Development: Angular & Redux, NgRx, TypeScript, React & Redux, JavaScript, RxJS, HTML5, CSS, SASS, SCSS, Bootstrap, Angular Material, npm, Webpack, Git, GitHub, MongoDB, VSCode, WebStorm
+    
+*   Frontend Technologies: Design Patterns, Responsive Web Design, Object-Oriented Programming (OOP), Single Page Applications (SPAs), Web APIs, WebSocket
+    
+*   Prototyping Tools: Figma, Draw.io, Webflow, Adobe Illustrator, Adobe Photoshop
+    
+*   Testing and collaboration: GitHub Projects, Postman, Jest
 
 #### 🏗️ Contributions
 
