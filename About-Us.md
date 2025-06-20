@@ -191,7 +191,7 @@ This culture of transparency, accountability, and continuous improvement enabled
 
 #### 📄 Short bio
 
- - Add short information about yourself.
+ I am a bored housewife with nothing to do, so I am entertaining myself by studying at RS School in the hope that someday my desire and dream of being a front-end developer will come true. I like to see the result of my work, enjoy the process and I am happy like a child every time when the result exceeds expectations.
 
 #### 🌐 Contact information
 
