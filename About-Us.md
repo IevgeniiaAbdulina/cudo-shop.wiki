@@ -191,7 +191,7 @@ This culture of transparency, accountability, and continuous improvement enabled
 
 #### 📄 Short bio
 
- _I am a software engineer-economist by education, but unfortunately I have never worked in my field. Currently, I am a bored housewife with nothing to do, so I am entertaining myself by studying at RS School in the hope that someday my desire and dream of being a front-end developer will come true. I like to see the result of my work, enjoy the process and I am very happy like a child every time when the result exceeds expectations. I like reading classic literature, I enjoy crocheting, and I can't sit still, so I always try to learn something new._
+ _I am a software engineer-economist by education, but unfortunately I have never worked in my speciality. Currently, I am a bored housewife with nothing to do, so I am entertaining myself by studying at RS School in the hope that someday my desire and dream of being a front-end developer will come true. I like to see the result of my work, enjoy the process and I am very happy like a child every time when the result exceeds expectations. I like reading classic literature, I enjoy crocheting, and I can't sit still, so I always try to learn something new._
 
 #### 🌐 Contact information
 
@@ -201,9 +201,10 @@ This culture of transparency, accountability, and continuous improvement enabled
 
 #### 💻 Technical skills
 
-- Angular
-- TypeScript
-- SASS
+- **Frontend Development**: HTML5, CSS3, SCSS, JavaScript, TypeScript, Angular 
+- **Tools & Technologies**: Microsoft Visual Studio Code, Git, GitHub, Webpack
+- **Programming Languages**: Java (basics)
+- **Concepts**: Object-Oriented Programming (OOP)
 
 #### 🏗️ Contributions
 
