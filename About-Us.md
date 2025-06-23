@@ -3,7 +3,7 @@
 
 ## Alena Papruha
 
-#### 🎯 My role in a team: Developer
+#### 🎯 My role in a team: Front-end Developer
 
 <img width="150" alt="photo" src="https://github.com/user-attachments/assets/a454eb76-9b59-4378-a33d-2c3df166f212" />
 
@@ -73,7 +73,7 @@ By leveraging these collaborative practices, we were able to efficiently manage 
 
 ## Ievgeniia Abdulina
 
-#### 🎯 My role in a team: Developer, Team Leader
+#### 🎯 My role in a team: Front-end Developer, Team Leader
 
 <img width="150" alt="photo" src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2Fpersonal-photo.jpg?alt=media&token=48b20857-94c2-4fb3-940f-be41c7c00302" />
 
@@ -183,7 +183,7 @@ This culture of transparency, accountability, and continuous improvement enabled
 
 ## Volha Rekun
 
-#### 🎯 My role in a team: Developer
+#### 🎯 My role in a team: Front-end Developer
 
 🖼️ _Add a clear and relevant photo_
 
