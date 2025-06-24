@@ -11,7 +11,15 @@
 - [Team Name](#Team-Name)
 - [Team Members](#Team-Members)
 - [Technology](#Technology-what-we-use)
-- []()
+- [Project overview](#Project-overview)
+  - [Main Page](#Main-Page) 🏠
+  - [Login Page](#Login-Page) 🖥️🔐
+  - [Registration Page](#Registration-Page) 🖥️📝
+  - [Catalog Product Page](#Catalog-Product-Page) 📋
+  - [Detailed Product Page](#Detailed-Product-Page) 🔎
+  - [User Profile Page](#User-Profile-Page) 👤
+  - [Basket Page](#Basket-Page) 🛒
+  - [About Us Page](#About-Us-Page) 🙋‍♂️🙋‍♀️
 
 
 ## Team Name: CUDO-SHOP Angular team
@@ -36,3 +44,23 @@
     <img src="https://skillicons.dev/icons?i=angular,ts,sass,jest,reactivex,postman,npm,webpack,git,github,vscode,webstorm" />
   </a>
 </p>
+
+
+## Project overview:
+ - [Main Page](#Main-Page) 🏠
+ - [Login Page](#Login-Page) 🖥️🔐
+ - [Registration Page](#Registration-Page) 🖥️📝
+ - [Catalog Product Page](#Catalog-Product-Page) 📋
+ - [Detailed Product Page](#Detailed-Product-Page) 🔎
+ - [User Profile Page](#User-Profile-Page) 👤
+ - [Basket Page](#Basket-Page) 🛒
+ - [About Us Page](#About-Us-Page) 🙋‍♂️🙋‍♀️
+
+#### Main Page
+#### Login Page
+#### Registration Page
+#### Catalog Product Page
+#### Detailed Product Page
+#### User Profile Page
+#### Basket Page
+#### About Us Page
