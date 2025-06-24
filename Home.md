@@ -63,7 +63,7 @@
 </p>
 
 <div>
-<video src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2FFinal-task%2Fvideo-presentation%2FCudo-Shop-main-page.mp4?alt=media&token=b67797c6-d1d4-4cee-a20f-d6b3ff1f91dc" width="320" height="240" controls></video>
+  <video src="https://youtu.be/zEO9nstbrow?si=LhtWk7lbtmf6tlBD" width="320" height="240" controls></video>
 </div>
 
 </details>
