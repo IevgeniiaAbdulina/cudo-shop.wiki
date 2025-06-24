@@ -62,6 +62,10 @@
   <img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
 
+<div>
+<video src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2FFinal-task%2Fvideo-presentation%2FCudo-Shop-main-page.mp4?alt=media&token=b67797c6-d1d4-4cee-a20f-d6b3ff1f91dc" width="320" height="240" controls></video>
+</div>
+
 </details>
 
 #### Login Page
