@@ -11,7 +11,13 @@
 
 ## [Team Name: Angular team](#team)
 
- - Students of the course **"RS_School JS/FE Course EN 2024Q4"**
+ - This project was created as part of the RS School learning course 
+
+<a href="https://rs.school/courses/javascript" target="_blank"><img alt="logo" width="50" src="https://rs.school/_next/static/media/rss-logo.c19ce1b4.svg" /></a>
+
+[**"RS_School JS/FE Course EN 2024Q4"**](https://rs.school/courses/javascript)
+
+
  - Mentor: [Nastassia Khaurychava](https://github.com/nastyatsimanovich97) 🌟
 
 ## [Team Members:](#team)
