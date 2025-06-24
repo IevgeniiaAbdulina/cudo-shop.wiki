@@ -179,9 +179,9 @@
 <details><summary>About Us Page Image</summary>
 
 <p align="center">
-  <img width="1920" alt="about-us-hero" src="https://github.com/user-attachments/assets/b56d333f-0723-4461-b915-4a4200e61b4e" />
+  <img width="1920" alt="about-us-hero-sm" src="https://github.com/user-attachments/assets/7fb983b0-8fda-4c85-909f-160779a978e6" />
   <img width="1920" alt="about-us-team" src="https://github.com/user-attachments/assets/698337c5-00d9-49e0-8267-fa3b9ddfbb20" />
-  <img width="1920" alt="about-us-conclusion" src="https://github.com/user-attachments/assets/e3a1e79c-4d99-4930-852f-eb1d0a84d69e" />
+  <img width="1920" alt="about-us-conclusion" src="https://github.com/user-attachments/assets/7b6175a3-a61e-4d8e-bfd5-5c1e27209d36" />
 </p>
 
 </details>
