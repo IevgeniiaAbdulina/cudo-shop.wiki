@@ -62,9 +62,7 @@
   <img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
 
-<div>
-  <video src="https://youtu.be/zEO9nstbrow?si=LhtWk7lbtmf6tlBD" width="320" height="240" controls></video>
-</div>
+[![](https://youtu.be/zEO9nstbrow?si=LhtWk7lbtmf6tlBD)](https://youtu.be/zEO9nstbrow?si=RqlKLhWo-FShGNpz)
 
 </details>
 
