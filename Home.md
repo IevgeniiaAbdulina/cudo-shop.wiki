@@ -4,7 +4,7 @@
 <p style="color:#8b74e9; font-size: 20px">Platform for searching and purchasing books in English.</p>
 
 <p align="center">
-<img width="300" alt="books image" src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2FFinal-task%2FWavy_Edu-01_Single-10-%5BConverted%5D.png?alt=media&token=781c7599-ad2f-424a-bf15-8acfca007317" />
+  <img width="1000" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
 
 ### List of Content:
@@ -54,16 +54,19 @@
  - [Basket Page](#Basket-Page) 🛒
  - [About Us Page](#About-Us-Page) 🙋‍♂️🙋‍♀️
 
+
 #### Main Page
+<details><summary>Main Page Image</summary>
 
 <p align="center">
   <img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
 
+</details>
 
 #### Login Page
 
-<details><summary>Login Page Image</summary>
+<details><summary>Login Page Images</summary>
 
 <p align="center">
   <img width="1078" alt="login-page" src="https://github.com/user-attachments/assets/d3191dc6-770c-4432-bade-72c72418f8b0" />
@@ -77,7 +80,7 @@
 
 #### Registration Page
 
-<details><summary>Registration Page Image</summary>
+<details><summary>Registration Page Images</summary>
 
 <p align="center">
   <img width="1079" alt="registration-page" src="https://github.com/user-attachments/assets/a7f5f846-604b-401b-ba56-c99032f05409" />
@@ -92,7 +95,7 @@
 
 #### Catalog Product Page
 
-<details><summary>Catalog Product Page Image</summary>
+<details><summary>Catalog Product Page Images</summary>
 
 <p align="center">
   Catalog Product Page with books
@@ -108,7 +111,7 @@
 
 #### Detailed Product Page
 
-<details><summary>Detailed Product Page Image</summary>
+<details><summary>Detailed Product Page Images</summary>
 
 <p align="center">
   Detailed Product Page with a particular book
@@ -124,7 +127,7 @@
 
 #### User Profile Page
 
-<details><summary>User Profile Page Image</summary>
+<details><summary>User Profile Page Images</summary>
 
 <p align="center">
   <img width="1920" alt="profile-page" src="https://github.com/user-attachments/assets/73f9b0ba-ad2b-407d-95df-cd30b8dcb991" />
@@ -160,7 +163,7 @@
 #### Basket Page
 
 
-<details><summary>Basket Page Image</summary>
+<details><summary>Basket Page Images</summary>
 
 <p align="center">
   Basket Page with Products, Discounts and Promo Code
@@ -176,7 +179,7 @@
 
 #### About Us Page
 
-<details><summary>About Us Page Image</summary>
+<details><summary>About Us Page Images</summary>
 
 <p align="center">
   <img width="1920" alt="about-us-hero-sm" src="https://github.com/user-attachments/assets/7fb983b0-8fda-4c85-909f-160779a978e6" />
