@@ -8,20 +8,25 @@
 </p>
 
 
-
 ## [Team Name: Angular team](#team)
 
  - This project was created as part of the RS School learning course 
 
-<a href="https://rs.school/courses/javascript" target="_blank"><img alt="logo" width="50" src="https://rs.school/_next/static/media/rss-logo.c19ce1b4.svg" /></a>
-
-[**"RS_School JS/FE Course EN 2024Q4"**](https://rs.school/courses/javascript)
+<a href="https://rs.school/courses/javascript" target="_blank"><img alt="logo" width="50" src="https://rs.school/_next/static/media/rss-logo.c19ce1b4.svg" /></a> [**"RS_School JS/FE Course EN 2024Q4"**](https://rs.school/courses/javascript)
 
 
  - Mentor: [Nastassia Khaurychava](https://github.com/nastyatsimanovich97) 🌟
 
 ## [Team Members:](#team)
 
-1. [**Alena Papruha**](https://github.com/alenavp) 👩‍💻
-2. [**Ievgeniia Abdulina**](https://github.com/ievgeniiaabdulina) 👩‍💻🙋‍♀️ (_team leader_)
-3. [**Volha Rekun**](https://github.com/rekunolya) 👩‍💻
+1. [**Alena Papruha**](https://github.com/alenavp) 👩‍💻 Frontend Developer
+2. [**Ievgeniia Abdulina**](https://github.com/ievgeniiaabdulina) 👩‍💻🙋‍♀️ Frontend Developer, _Team leader_
+3. [**Volha Rekun**](https://github.com/rekunolya) 👩‍💻 Frontend Developer
+
+## [Technology what we use:](#technology)
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=angular,ts,sass,jest,reactivex,postman,npm,webpack,git,github,vscode,webstorm" />
+  </a>
+</p>
