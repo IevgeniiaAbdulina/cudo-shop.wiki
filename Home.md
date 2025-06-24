@@ -57,18 +57,58 @@
  - [About Us Page](#About-Us-Page) 🙋‍♂️🙋‍♀️
 
 #### Main Page
-<summery>
+
 <p align="center">
-<img width="600" alt="screenshot application" src="" />
+<img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
-</summery>
+
 
 #### Login Page
+
+<details><summary>Login Page Image</summary>
+
+<p align="center">
+<img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
+</p>
+
+</details>
+
 #### Registration Page
+
+<details><summary>Registration Page Image</summary>
+
+<p align="center">
+<img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
+</p>
+
+</details>
+
+
 #### Catalog Product Page
+
+<details><summary>Catalog Product Page Image</summary>
+
+<p align="center">
+<img width="1920" alt="product-page-books" src="https://github.com/user-attachments/assets/1d6e6744-8a2f-4dd5-835e-7b033f7f600c" />
+<img width="1920" alt="product-page-cosmetics-with-solting" src="https://github.com/user-attachments/assets/9614119d-97da-462b-bc2c-ec3ee859aedb" />
+</p>
+</details>
+
+
 #### Detailed Product Page
+
+<details><summary>Detailed Product Page Image</summary>
+<img width="1920" alt="product-details-book" src="https://github.com/user-attachments/assets/0d08ca6c-0d63-4e0a-bc06-ed3a27f10ce4" />
+<img width="1920" alt="product-details-book-added-to-cart" src="https://github.com/user-attachments/assets/0dc88d21-b092-434f-af03-ec3806ce16e5" />
+<p align="center">
+
+</p>
+
+</details>
+
+
 #### User Profile Page
 #### Basket Page
 #### About Us Page
 
-#### [To top](#List-of-Content)
+#### [To top](#CUDO-SHOP)
