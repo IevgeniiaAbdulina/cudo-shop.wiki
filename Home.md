@@ -12,14 +12,6 @@
 - [Team Members](#Team-Members)
 - [Technology](#Technology-what-we-use)
 - [Project overview](#Project-overview)
-  - [Main Page](#Main-Page) 🏠
-  - [Login Page](#Login-Page) 🖥️🔐
-  - [Registration Page](#Registration-Page) 🖥️📝
-  - [Catalog Product Page](#Catalog-Product-Page) 📋
-  - [Detailed Product Page](#Detailed-Product-Page) 🔎
-  - [User Profile Page](#User-Profile-Page) 👤
-  - [Basket Page](#Basket-Page) 🛒
-  - [About Us Page](#About-Us-Page) 🙋‍♂️🙋‍♀️
 
 
 ## Team Name: CUDO-SHOP Angular team
@@ -49,7 +41,10 @@
 </p>
 
 
-## Project overview:
+## Project overview
+
+📋 List of Screenshots:
+
  - [Main Page](#Main-Page) 🏠
  - [Login Page](#Login-Page) 🖥️🔐
  - [Registration Page](#Registration-Page) 🖥️📝
