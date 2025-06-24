@@ -68,7 +68,8 @@
 <details><summary>Login Page Image</summary>
 
 <p align="center">
-<img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
+<img width="1078" alt="login-page" src="https://github.com/user-attachments/assets/d3191dc6-770c-4432-bade-72c72418f8b0" />
+<img width="1080" alt="login-page-with-validation" src="https://github.com/user-attachments/assets/60df4d3f-f9db-40aa-b0d6-65ddffa870f2" />
 </p>
 
 </details>
@@ -78,7 +79,8 @@
 <details><summary>Registration Page Image</summary>
 
 <p align="center">
-<img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
+<img width="1079" alt="registration-page" src="https://github.com/user-attachments/assets/a7f5f846-604b-401b-ba56-c99032f05409" />
+<img width="1068" alt="registration-page-with-validation" src="https://github.com/user-attachments/assets/b55fc558-df6d-488c-ae23-de41d4be0e83" />
 </p>
 
 </details>
