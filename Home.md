@@ -158,6 +158,32 @@
 </details>
 
 #### Basket Page
+
+
+<details><summary>Basket Page Image</summary>
+
+<p align="center">
+  Basket Page with Products, Discounts and Promo Code
+  <img width="1920" alt="cart-page" src="https://github.com/user-attachments/assets/e76b47b2-d9ce-44d3-b3c9-81af88e06c2e" />
+</p>
+
+<p align="center">
+  Basket Page is empty
+  <img width="1920" alt="cart-empty" src="https://github.com/user-attachments/assets/8ed265a3-6d14-4e5d-a69c-7af4bc770aa3" />
+</p>
+
+</details>
+
 #### About Us Page
+
+<details><summary>About Us Page Image</summary>
+
+<p align="center">
+  <img width="1920" alt="about-us-hero" src="https://github.com/user-attachments/assets/b56d333f-0723-4461-b915-4a4200e61b4e" />
+  <img width="1920" alt="about-us-team" src="https://github.com/user-attachments/assets/698337c5-00d9-49e0-8267-fa3b9ddfbb20" />
+  <img width="1920" alt="about-us-conclusion" src="https://github.com/user-attachments/assets/e3a1e79c-4d99-4930-852f-eb1d0a84d69e" />
+</p>
+
+</details>
 
 #### [To top](#CUDO-SHOP)
