@@ -43,6 +43,9 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=angular,ts,sass,jest,reactivex,postman,npm,webpack,git,github,vscode,webstorm" />
   </a>
+  <a href="https://docs.commercetools.com/api">
+    <img width="48" alt="Commercetools" src="https://github.com/user-attachments/assets/61015258-d4e1-4b23-a0aa-ef18a3152fbf" /> 
+  </a>
 </p>
 
 
