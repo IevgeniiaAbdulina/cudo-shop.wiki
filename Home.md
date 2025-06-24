@@ -7,7 +7,7 @@
 <img width="300" alt="books image" src="https://firebasestorage.googleapis.com/v0/b/personal-portfolio-b7e69.appspot.com/o/RS-School-JavaScript-course-2024%2FFinal-task%2FWavy_Edu-01_Single-10-%5BConverted%5D.png?alt=media&token=781c7599-ad2f-424a-bf15-8acfca007317" />
 </p>
 
-### 📋 List of Content:
+### List of Content:
 - [Team Name](#Team-Name)
 - [Team Members](#Team-Members)
 - [Technology](#Technology-what-we-use)
@@ -57,6 +57,12 @@
  - [About Us Page](#About-Us-Page) 🙋‍♂️🙋‍♀️
 
 #### Main Page
+<summery>
+<p align="center">
+<img width="600" alt="screenshot application" src="" />
+</p>
+</summery>
+
 #### Login Page
 #### Registration Page
 #### Catalog Product Page
@@ -64,3 +70,5 @@
 #### User Profile Page
 #### Basket Page
 #### About Us Page
+
+#### [To top](#List-of-Content)
