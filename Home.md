@@ -92,22 +92,37 @@
 <img width="1920" alt="product-page-books" src="https://github.com/user-attachments/assets/1d6e6744-8a2f-4dd5-835e-7b033f7f600c" />
 <img width="1920" alt="product-page-cosmetics-with-solting" src="https://github.com/user-attachments/assets/9614119d-97da-462b-bc2c-ec3ee859aedb" />
 </p>
+
 </details>
 
 
 #### Detailed Product Page
 
 <details><summary>Detailed Product Page Image</summary>
+
+<p align="center">
 <img width="1920" alt="product-details-book" src="https://github.com/user-attachments/assets/0d08ca6c-0d63-4e0a-bc06-ed3a27f10ce4" />
 <img width="1920" alt="product-details-book-added-to-cart" src="https://github.com/user-attachments/assets/0dc88d21-b092-434f-af03-ec3806ce16e5" />
-<p align="center">
-
 </p>
 
 </details>
 
 
 #### User Profile Page
+
+<details><summary>User Profile Page Image</summary>
+
+<p align="center">
+<img width="1920" alt="profile-page" src="https://github.com/user-attachments/assets/73f9b0ba-ad2b-407d-95df-cd30b8dcb991" />
+<img width="1920" alt="profile-page-edit-personal-info" src="https://github.com/user-attachments/assets/7a141f20-d6f3-4c51-8c7e-adfc9f14bcd0" />
+<img width="1920" alt="profile-page-change-password" src="https://github.com/user-attachments/assets/a81e6a6c-acdd-4fd4-ad38-9d0a94c30506" />
+<img width="1920" alt="profile-page-addresses" src="https://github.com/user-attachments/assets/c281e0c8-2f68-4087-a91c-d3e058aac139" />
+<img width="1920" alt="profile-page-addresses-add-address" src="https://github.com/user-attachments/assets/b714210a-6db8-48e6-8804-43e94698bccb" />
+<img width="1920" alt="profile-page-addresses-edit" src="https://github.com/user-attachments/assets/84fab777-ba9a-49dd-b131-ef34aa3b19d7" />
+</p>
+
+</details>
+
 #### Basket Page
 #### About Us Page
 
