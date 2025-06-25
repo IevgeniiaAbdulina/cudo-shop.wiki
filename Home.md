@@ -7,6 +7,8 @@
   <img width="1000" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
 
+### Cudo-Shop Video Presentation: [https://youtu.be/kiZSu4YVrcE](https://youtu.be/kiZSu4YVrcE)
+
 ### List of Content:
 - [Team Name](#Team-Name)
 - [Team Members](#Team-Members)
