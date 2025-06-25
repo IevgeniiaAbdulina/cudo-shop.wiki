@@ -64,8 +64,6 @@
   <img width="1920" alt="main-page" src="https://github.com/user-attachments/assets/1d51d16e-340d-44a4-8f6e-8d785bbb4bb2" />
 </p>
 
-[![](https://markdown-videos-api.jorgenkh.no/youtube/zEO9nstbrow?si=RqlKLhWo-FShGNpz)](https://youtu.be/zEO9nstbrow?si=RqlKLhWo-FShGNpz)
-
 </details>
 
 #### Login Page
