@@ -7,5 +7,8 @@
 - [Ievgeniia Abdulina](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#Ievgeniia-Abdulina)
 - [Volha Rekun](https://github.com/IevgeniiaAbdulina/cudo-shop/wiki/About-Us#volha-rekun)
 
-### Webpage
+### Webpage Demo
 [CUDO-SHOP page](https://ievgeniiaabdulina.github.io/cudo-shop/)
+
+### Video Demo
+[CUDO-SHOP Presentation](https://youtu.be/kiZSu4YVrcE)
